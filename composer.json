@@ -1,0 +1,39 @@
+{
+    "name": "readymate/build-sync",
+    "description": "Sync a Laravel install's compiled front-end build from a base install over HTTP, with a built-in UI.",
+    "version": "1.0.0",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "vite",
+        "build",
+        "assets",
+        "sync"
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-zip": "*",
+        "guzzlehttp/guzzle": "^7.8|^8.0",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/http": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Readymate\\BuildSync\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Readymate\\BuildSync\\BuildSyncServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
